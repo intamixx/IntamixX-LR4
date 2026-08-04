@@ -12,6 +12,7 @@ cd Intamixx-LR4
 git submodule add https://github.com/DISTRHO/DPF.git dep/dpf
 cd dep/dpf
 git checkout bbedb38
+git submodule update --init --recursive
 cd ../..
 
 # Add DPF-Widgets
