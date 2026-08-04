@@ -1,0 +1,15 @@
+[submodule "heavylib"]
+	path = dep/heavylib
+	url = https://github.com/Wasted-Audio/heavylib.git
+[submodule "wstd.cmpnnts"]
+	path = dep/wstd.cmpnnts
+	url = https://github.com/Wasted-Audio/wstd.cmpnnts.git
+[submodule "dpf"]
+	path = dep/dpf
+	url = https://github.com/DISTRHO/DPF.git
+[submodule "dpf-widgets"]
+	path = dep/dpf-widgets
+	url = https://github.com/Wasted-Audio/DPF-Widgets.git
+[submodule "dep/wstd.clrs"]
+	path = dep/wstd.clrs
+	url = https://github.com/Wasted-Audio/wstd.clrs.git
