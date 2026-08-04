@@ -2,7 +2,7 @@
 
 ![alt text](https://github.com/intamixx/Intamixx-LR4/blob/main/Intamixx-LR4.png)
 
-IntamixX LR4 is a high-quality stereo Linkwitz-Riley 4th order (LR4) crossover processor designed for live sound systems, studio workflows, and DAW-based audio production.
+IntamixX LR4 is a high-quality 6-output 3-band Linkwitz-Riley 4th order (LR4) crossover processor designed for live sound systems, studio workflows, and DAW-based audio production.
 
 Built using the Heavy compiler and custom hv.filter~ Heavy abstractions created in PlugData, with a Distrho Plugin Framework (DPF) interface, IntamixX LR4 provides an efficient and flexible DSP crossover solution with precise band separation and phase-aligned crossover points.
 
