@@ -1,0 +1,43 @@
+{
+    "name": "IntamixX-LR4",
+    "dpf": {
+        "dpf_path": "../dep/",
+        "makefile_dep": [
+            "wstd.clrs"
+        ],
+        "enable_ui": true,
+        "enable_modgui": true,
+        "ui_size": {
+            "width": 210,
+            "height": 450
+        },
+        "midi_input": 0,
+        "midi_output": 0,
+        "denormals": false,
+        "version": "1, 0, 1",
+        "maker": "Intamixx",
+        "brand_id": "Intamixx",
+        "brand_id_no_vst3": true,
+        "unique_id": "IntamixX-LR4",
+        "license": "GPL-3.0-or-later",
+        "homepage": "https://github.com/intamixx",
+        "plugin_uri": "https://github.com/intamixx/IntamixX-LR4",
+        "plugin_clap_id": "audio.intamixx.intamixx-lr4",
+        "plugin_formats": [
+            "lv2_sep",
+            "vst2",
+            "vst3",
+            "jack",
+            "clap"
+        ],
+	"lv2_info": "lv2:FilterPlugin",
+	"vst3_info": "Fx|Filter",
+	"clap_info": [
+	    "audio-effect",
+	    "filter",
+	    "crossover",
+	    "multiband",
+	    "stereo"
+	]
+    }
+}

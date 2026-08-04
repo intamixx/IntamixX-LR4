@@ -1,0 +1,19 @@
+{
+  "IntamixX_LR4.lv2": {
+    "source_code_url": "https://github.com/intamixx/IntamixX-LR4",
+    "donate_url": "https://github.com/sponsors/intamixx",
+    "screenshot": "IntamixX_LR4.png",
+    "categories": [
+      "Multiband",
+      "Filter",
+      "Equaliser"
+    ],
+    "tags": [
+      "linkwitz-riley",
+      "lr4",
+      "crossover",
+      "multiband",
+      "stereo"
+    ]
+  }
+}
