@@ -1,4 +1,6 @@
-IntamixX LR4 — Linkwitz-Riley 4th Order Multiband Crossover
+**IntamixX LR4 — Linkwitz-Riley 4th Order Multiband Crossover**
+
+![alt text](https://github.com/intamixx/Intamixx-LR4/blob/main/Intamixx-LR4.png)
 
 IntamixX LR4 is a high-quality stereo Linkwitz-Riley 4th order (LR4) crossover processor designed for live sound systems, studio workflows, and DAW-based audio production.
 
@@ -6,9 +8,9 @@ Built using the Heavy compiler and custom hv.filter~ Heavy abstractions created 
 
 The plugin splits the stereo input signal into three independently controllable frequency bands:
 
-Low band
-Mid band
-High band
+- Low band
+- Mid band
+- High band
 
 Each band provides independent gain adjustment from -15 dB to +15 dB, allowing level balancing between frequency ranges for system tuning, creative processing, or multiband sound design.
 
